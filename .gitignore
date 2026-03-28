@@ -1,0 +1,9 @@
+# Allowlist: only track akshare-a-stock
+/*
+!.gitignore
+!README.md
+!akshare-a-stock/
+
+# ClawHub auto-generated
+_meta.json
+.clawhub/
