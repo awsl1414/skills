@@ -3,6 +3,7 @@
 !.gitignore
 !README.md
 !akshare-a-stock/
+!60s-api/
 
 # ClawHub auto-generated
 _meta.json
